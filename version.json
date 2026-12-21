@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.0",
+    "version":  "1.6.1",
     "notes":  "Money safety: lowering an invoice after it was paid no longer lets a Wix refresh book the same money twice, and the same payment entered twice for one customer on one day asks first.",
-    "sha256":  "0cc4a9bd8d3cee478772260edf643d31ebf7c7e08d24cf9150b0a805aef61fa4",
-    "url":  "https://github.com/Stevo238/beef-invoices-releases/releases/download/v1.6.0/BeefInvoices.exe"
+    "sha256":  "a143a79a9acd59f1ac9bde3b5bd7f252ff30099455e49ff35d839e2583ce6eba",
+    "url":  "https://github.com/Stevo238/beef-invoices-releases/releases/download/v1.6.1/BeefInvoices.exe"
 }
